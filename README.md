@@ -1,14 +1,16 @@
-# SECVRED Homebrew tap — private release candidate
+# SECVRED Homebrew tap
 
-This branch contains distribution metadata only. The application source remains private. The release is a private draft and is not ready for public installation; do not publish until local validation is complete and the owner explicitly authorizes publication.
+SECVRED is a macOS terminal security assessment tool from SVPERIOR. This repository contains distribution metadata; the application source is private. Reports remain on the Mac.
 
-The candidate packages ad-hoc-signed binaries and does not use an Apple Developer identity or notarization. It targets macOS 15 or later. Clients may receive macOS warnings or background activity notifications, and the optional protected-check helper requires administrator authorization.
-
-Once a release is approved and made public, the intended install command is:
+Requires macOS 15 or later and Homebrew:
 
 ```sh
 brew install svperior-jon/secvred/svperior
 svperior
 ```
 
-Reports remain on the user's Mac. A checksum validates a download against this tap's metadata, but does not independently identify its publisher.
+Choose **SECVRED Scan Setup** to enable protected checks. macOS asks for an administrator password during setup and when reauthorizing a new version. SECVRED does not store that password. Daily scans are optional; macOS may display a background activity notification when they are enabled.
+
+The executables are ad-hoc signed and are not notarized by Apple. Depending on the Mac and how the files are downloaded, macOS may show a security warning. Homebrew checks the package checksum against this tap; that checksum does not independently establish publisher identity.
+
+Scans are point-in-time observations. The reports identify checks that failed or could not be verified. Use network discovery only on networks you are authorized to assess.
