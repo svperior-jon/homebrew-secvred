@@ -1,12 +1,14 @@
-# SECVRED Homebrew tap
+# SECVRED Homebrew tap — private release candidate
 
-Private pre-release draft. The application source code is not in this repository. The signed test binary is not yet notarized, and this tap is not ready for client installation.
+This branch contains distribution metadata only. The application source remains private. The release is a private draft and is not ready for public installation; do not publish until local validation is complete and the owner explicitly authorizes publication.
 
-After notarization, release publication, and a clean install test, the intended commands are:
+The candidate packages ad-hoc-signed binaries and does not use an Apple Developer identity or notarization. It targets macOS 15 or later. Clients may receive macOS warnings or background activity notifications, and the optional protected-check helper requires administrator authorization.
+
+Once a release is approved and made public, the intended install command is:
 
 ```sh
-brew tap svperior-jon/secvred
-brew install --cask svperior
+brew install svperior-jon/secvred/svperior
+svperior
 ```
 
-The tap contains only distribution metadata. Reports remain local to the user’s Mac.
+Reports remain on the user's Mac. A checksum validates a download against this tap's metadata, but does not independently identify its publisher.
